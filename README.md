@@ -11,3 +11,4 @@ El trabajo consiste en transformar el modelo de datos desnormalizado en un esque
 - **Consultas, filtros y ordenamientos (`SELECT`, `WHERE`, `DISTINCT`, `ORDER BY`):** Recuperacion de registros con seleccion de columnas, alias (`AS`), valores unicos (`DISTINCT`), condiciones lógicas (`AND`), busqueda por patrones (`LIKE`), comprobacion de nulos (`IS NOT NULL`) y ordenamiento ascendente (`ASC`) y descendente (`DESC`).
 - **Actualizacion y eliminacion de datos (`UPDATE`, `DELETE`):** Modificacion controlada del estado de ordenes de compra y cantidades de stock, y eliminacion puntual de registros en `Detalle_Orden_Compra` manteniendo la coherencia del modelo.
 
+
