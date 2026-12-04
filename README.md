@@ -1,3 +1,6 @@
+<img width="263" height="76" alt="8" src="https://github.com/user-attachments/assets/dbe143e8-7b97-4334-8cc8-bd68d637eed2" />
+
+
 # Gestion de Stock, Proveedores y Ordenes de Compra en SQL (3FN)
 
 Este repositorio contiene el script **SQL (DDL y DML)** elaborado a partir del proceso de normalizacion (0FN, 1FN, 2FN y 3FN) aplicado a un sistema de inventario y compras que administra depositos, productos, existencias por ubicacion, proveedores, costos/condiciones de abastecimiento, ordenes de compra y detalle de pedidos.
